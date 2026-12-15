@@ -1,0 +1,35 @@
+# Dependencias y caché local
+node_modules/
+.pnpm-store/
+
+# Compilación y caché de Vite y TypeScript
+dist/
+.vite/
+*.tsbuildinfo
+
+# Variables de entorno locales
+.env
+.env.*
+!.env.example
+
+# Cobertura y reportes de pruebas
+coverage/
+test-results/
+playwright-report/
+**/playwright/.cache/
+**/playwright/.auth/
+
+# Artefactos locales de Archify
+.archify/
+
+# Logs de gestores de paquetes
+npm-debug.log*
+pnpm-debug.log*
+.pnpm-debug.log*
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Guias de prompts
+docs/prompts/
