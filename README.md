@@ -22,4 +22,4 @@ El repositorio contiene la documentación de ingeniería y las instrucciones de 
 | [ADR](docs/adr/README.md) | Registro de decisiones arquitectónicas. |
 | [Plantilla SDD](specs/000-template/spec.md) | Punto de partida para una especificación significativa. |
 
-El [espacio Sumas en Notion](https://app.notion.com/p/Sumas-4362a49f6c6180cc9011d60ab28e4c5a) contiene el contexto general y la planeación. Los requisitos técnicos, tareas y evidencias se mantienen en Git.
+Consulta la [guía de fuentes de verdad y uso de Notion](docs/sdd.md#fuentes-de-verdad) para ubicar el contexto del proyecto y el avance de la implementación.

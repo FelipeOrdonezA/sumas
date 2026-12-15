@@ -20,3 +20,9 @@
 ## Resultado
 
 El usuario aprobó el resultado documental y la verificación local de Archify el 2026-12-15. El [registro de aceptación](acceptance.md) documenta el cierre del Hito 0.1.
+
+## Ajuste metodológico posterior al cierre
+
+El 2026-12-15 se incorporó la distinción entre el contexto de negocio en Notion y el seguimiento de la implementación en el repositorio. Se formalizaron la autonomía dentro del plan aprobado, los commits locales por unidad verificada, la reanudación de sesiones y el cierre tras aprobación del usuario. Las reglas generales están en [AGENTS.md](../../AGENTS.md) y en el [manual SDD](../../docs/sdd.md).
+
+La revisión de T07 comprobó los enlaces y anclas de los archivos editados, el alcance documental del diff y la coherencia entre las reglas de commits, autonomía y aceptación. El ajuste conserva la [aceptación original](acceptance.md), la adopción inicial de Archify y los aplazamientos de Graphify y Nx. Las tareas del Hito 0.2 siguen pendientes.

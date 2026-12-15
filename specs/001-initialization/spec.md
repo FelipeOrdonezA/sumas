@@ -18,7 +18,7 @@ Establecer las instrucciones, estándares y estructura documental que gobernará
 
 El alcance aprobado es documental e incluye el diagnóstico de Archify en el entorno local. El siguiente tramo del Hito 0 comprende la creación del workspace ejecutable, las bases de API y web, Docker Compose, persistencia aislada, suites de pruebas y activación de CI.
 
-Este hito excluye funcionalidades de negocio, altas de dependencias, datos reales, operaciones destructivas, conexiones a servicios operativos, commits y publicaciones. Graphify requiere una necesidad objetiva para reconsiderar su uso y Nx se reevaluará después del primer hito funcional.
+La autorización inicial de la entrega fue documental y excluía funcionalidades de negocio, altas de dependencias, datos reales, operaciones destructivas, conexiones a servicios operativos, commits y publicaciones. El commit de la entrega original se autorizó después de la aceptación. Graphify requiere una necesidad objetiva para reconsiderar su uso y Nx se reevaluará después del primer hito funcional.
 
 ## Referencias y trazabilidad
 

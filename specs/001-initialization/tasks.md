@@ -8,6 +8,7 @@
 | T04 | Especificar verificaciones automáticas, casos de fallo y activación. | T02. | [Controles](../../docs/testing.md#controles-automatizados). | Completada. |
 | T05 | Revisar archivos, alcance y evidencia para aceptación. | T02, T03 y T04. | [Revisión](review.md). | Completada. |
 | T06 | Aprobar el resultado documental. | T05. | [Aceptación](acceptance.md). | Completada. |
+| T07 | Incorporar el ajuste metodológico solicitado después del cierre y revisar la coherencia de las referencias. | T06. | [Revisión del ajuste](review.md#ajuste-metodológico-posterior-al-cierre). | Completada. |
 
 ## Activación en el siguiente tramo del Hito 0
 

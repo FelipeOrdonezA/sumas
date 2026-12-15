@@ -19,3 +19,7 @@ El 2026-12-15 el usuario aprobó en el chat ejecutar el Hito 0.1 documental y ve
 - Confirmar la visibilidad del remoto y la estrategia de escaneo de secretos antes de activar CI. Revisar la portabilidad y licencias de los artefactos y copias locales antes de decidir si se versionan.
 
 El detalle de ejecución y sus dependencias está en [tareas](tasks.md). La [revisión](review.md) y la [aceptación](acceptance.md) recogen la evidencia y el estado del cierre.
+
+## Ajuste metodológico posterior al cierre
+
+El 2026-12-15 el usuario solicitó incorporar las nuevas reglas de trabajo a [AGENTS.md](../../AGENTS.md) y al [manual SDD](../../docs/sdd.md). El ajuste se ejecuta como una unidad documental T07. Se revisan las referencias afectadas y se conserva el registro de aceptación de la entrega original. La implementación del Hito 0.2 queda fuera del alcance de T07.

@@ -15,5 +15,5 @@
 - Persiste instantes en UTC y muestra fechas en `America/Bogota`. Para fechas de calendario, documenta el significado en el contrato y evita convertirlas implícitamente en instantes.
 - Versiona las migraciones y revisa su efecto sobre integridad, permisos y datos existentes. Los cambios destructivos requieren autorización expresa.
 - Escribe comentarios que expliquen un motivo, una restricción o una decisión relevante.
-- Usa ESLint para análisis estático y Prettier para formato. Cuando un commit esté autorizado, sigue Conventional Commits, por ejemplo `docs: document engineering standards`.
+- Usa ESLint para análisis estático y Prettier para formato. Sigue la [estrategia de commits](sdd.md#estrategia-de-commits).
 - Registra las decisiones arquitectónicas en [ADR](adr/README.md) y mantén la evidencia del cambio en su especificación.
